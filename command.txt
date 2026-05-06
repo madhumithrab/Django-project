@@ -1,0 +1,25 @@
+pip install django
+python -m django --version
+========================================
+# To create project
+========================================
+python -m django startproject twitter
+cd twitter
+=================================
+To runserver
+=================================
+ python manage.py runserver
+===============================
+ To create feature App
+ =============================
+ python manage.py startapp tweet
+ ===================================
+ to create twitter App
+ ====================================
+ python manage.py startapp users
+ python manage.py startapp follows
+======================================
+install dijango
+=======================================
+pip install djangorestframework
+
