@@ -25,7 +25,7 @@ def create_tweet(request):
 
 @api_view(['GET'])
 def list_tweets(request):
-    tweets = Tweet.objects.all().order_by('-created_at')
+    tweets = Tweet.objects.select_related('user').order_by('-created_at')
     return Response(TweetSerializer(tweets, many=True).data)
 
 
@@ -43,3 +43,4 @@ def feed(request):
     ).order_by('-created_at')
 
     return Response(TweetSerializer(tweets, many=True).data)
+    
